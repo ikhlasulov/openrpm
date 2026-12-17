@@ -15,4 +15,4 @@ def main(version):
 
 
 if __name__ == '__main__':
-    sys.exit(main('1.1.0'))
+    sys.exit(main('1.1.1'))
