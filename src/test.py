@@ -324,6 +324,9 @@ class TestController:
 
     def _complete(self):
         self.active = False
+        if self.dialog:
+            self.dialog.close()
+            self.dialog = None
         self._stop_timer()
         self._unwire()
 
