@@ -65,6 +65,14 @@
         </recommends>
 
         <releases>
+                <release version="1.1.2" date="2026-12-23">
+                        <description>
+                                <p>Bug fix:</p>
+                                <ul>
+                                        <li>Close the end-confirmation dialog when the test completes</li>
+                                </ul>
+                        </description>
+                </release>
                 <release version="1.1.1" date="2026-12-17">
                         <description>
                                 <p>Packaging fix:</p>

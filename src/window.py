@@ -95,7 +95,7 @@ def set_clamp(builder, scale, wide=False):
 
 class OpenRpmApp(Adw.Application):
 
-    def __init__(self, version='1.1.1', **kwargs):
+    def __init__(self, version='1.1.2', **kwargs):
         super().__init__(application_id='io.github.ikhlasulov.OpenRPM', **kwargs)
         self.version = version
         self.builder = None
