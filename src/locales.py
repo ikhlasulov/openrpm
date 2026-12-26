@@ -27,7 +27,7 @@ _EN = {
     "result.label": "Result", "result.age": "Age", "result.total_score": "Score",
     "result.time_taken": "Time", "result.series": "Series", "result.correct": "Correct",
     "result.deviation": "Deviation", "result.return": "Return",
-    "result.interpretation": "Interpretation", "result.analysis": "Analysis &amp; Advice",
+    "result.interpretation": "Interpretation", "result.analysis": "Analysis & Advice",
     "result.stats": "Statistics", "result.series_title": "Series Results",
     "result.series_template": "Series {s}", "result.diagnosis": "Diagnosis",
     "result.reliability": "Reliability", "result.degree": "Degree", "result.status": "Status",

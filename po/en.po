@@ -180,7 +180,7 @@ msgid "result.interpretation"
 msgstr "Interpretation"
 
 msgid "result.analysis"
-msgstr "Analysis &amp; Advice"
+msgstr "Analysis & Advice"
 
 msgid "diag.exceptional"
 msgstr "Exceptional, Outstanding Intelligence"

@@ -180,7 +180,7 @@ msgid "result.interpretation"
 msgstr "Interpretasi"
 
 msgid "result.analysis"
-msgstr "Analisis &amp; Saran"
+msgstr "Analisis & Saran"
 
 msgid "diag.exceptional"
 msgstr "Inteligensi Luar Biasa, Menonjol"
