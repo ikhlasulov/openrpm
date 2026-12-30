@@ -143,6 +143,7 @@ class OpenRpmApp(Adw.Application):
 
     def _show_shortcuts(self, action, param):
         builder = Gtk.Builder()
+        builder.set_translation_domain('openrpm')
         builder.add_from_resource(f'{RESOURCE_BASE}ui/shortcuts.ui')
         shortcuts = builder.get_object('shortcuts_dialog')
         if shortcuts:
